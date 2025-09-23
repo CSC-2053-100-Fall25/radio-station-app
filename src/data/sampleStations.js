@@ -12,19 +12,7 @@
       nfl: null
     },
     
-  {
-    callsign: "WPEN",
-    frequency: "97.5",
-    format: "Sports",
-    slogan: "97.5 THE FANATIC",
-    city: "Burlington",
-    sp: "NJ",
-    distance: 9.04,
-    field_strength: 91.45,
-    mlb: null,
-    nfl: null,
-
-  },
+ 
 
   {
     callsign: "WXVU",
@@ -169,7 +157,9 @@
       distance: 9.04,
       field_strength: 91.45,
       mlb: null,
-      nfl: null
+      nfl: null,
+      nba: "Sixers",
+      nhl: "Flyers",
     },
     {
       callsign: "WPPZ-FM",
@@ -265,7 +255,8 @@
       distance: 48.39,
       field_strength: 54.93,
       mlb: null,
-      nfl: "Eagles"
+      nfl: "Eagles",
+      nba: "Sixers",
+      nhl: "Flyers",
     }
   ];
-
